@@ -1,0 +1,20 @@
+import math
+from turtle import *
+
+def hearta(k):
+    return 15 * math.sin(k) ** 3
+
+def heartb(k):
+    return 12 * math.cos(k) - 5 * math.cos(2 * k) - 2 * math.cos(3 * k) - math.cos(4 * k)
+
+# kecepatan maksimum
+speed(0)
+bgcolor('black')
+
+# loop lebih kecil biar cepat
+for i in range(300):
+    goto(hearta(i) * 20, heartb(i) * 20)
+    color("#AF1A1A")
+    goto(0, 0)
+
+done()
